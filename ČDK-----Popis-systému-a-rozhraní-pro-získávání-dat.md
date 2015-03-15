@@ -1,4 +1,3 @@
-#ČDK
 
 #Popis systému
 Na straně ČDK serveru se spustí sklízecí proces, který získává data (podobně jako je tomu u replikací) z jednotlivých instancí do svého uložiště. 
