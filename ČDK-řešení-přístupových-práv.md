@@ -1,4 +1,4 @@
-#ČDK řešení přístupových práv
+
 
 Server ČDK slouží pouze jako agregátor metadat a náhledů, vlastní data jsou uložena na zdrojových instancích K5 a jsou 
 (při přístupu na titul v ČDK) získávána přímo ze zdrojové instance.  Rozhodnutí o tom, zda ten konkrétní titul je dostupný, záleží tedy převsím na ní. 
