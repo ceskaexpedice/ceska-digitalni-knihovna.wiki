@@ -1,4 +1,4 @@
-#API pro zíkávání dat
+
 
 Protože se na straně ČDK jedná o standardní instanci K5 s drobnými úpravami, lze použít pro přístup 
 k datům stejný koncept, stejné [API](https://github.com/ceskaexpedice/kramerius/wiki/ClientAPIDEV)
