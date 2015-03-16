@@ -7,5 +7,7 @@ Realizace spočívá v implementaci vlastní [dodatečné podmínky](https://git
 podobné striktnímu filtru. Snaží se získat chráněný obsah ze zdrojové instance K5 a na základě vráceného HTTP kódu rozhoduje ostrým stavem ANO, NE. 
 
 
+![Striktní filter](cdk/cdkrights.png)
 
+Implementace filtru je videt [zde](https://github.com/pavel-stastny/cdkstrictfilter/blob/master/src/main/java/cz/knav/cdk/CDKStrictFilter.java)
 
