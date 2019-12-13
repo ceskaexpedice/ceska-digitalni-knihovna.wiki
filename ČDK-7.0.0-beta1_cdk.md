@@ -10,6 +10,12 @@ Instalace vychází z plně Krameria 7.0.0-beta1.  Pro bližší informace pros�
 
 ## Nastavení
 
-## Crawling 
+Pro nastavení je nutno obohatit o autentizaci vůči jednotlivým zdrojů. To je zařízeno konfiguračními proměnými, které jsou tvořeny následujícím způsobem: 
 
-Crawl vychází z původního 
+```
+# nastaveni pro zdroj vc:44679769-b5bb-4ac7-ad27-a0c44698c2ea 
+cdk.collections.sources.44679769-b5bb-4ac7-ad27-a0c44698c2ea.username=xxxx
+cdk.collections.sources.44679769-b5bb-4ac7-ad27-a0c44698c2ea.pswd=yyyy
+```
+ 
+
