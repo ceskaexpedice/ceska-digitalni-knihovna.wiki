@@ -22,8 +22,8 @@ Sklízení dat je rozdělěno do dvou fází. První je sklízení indexu. To vy
 
 Druhý typ sklízení je sklízení samotného FOXML. K tomu dochází až při přístupu uživatele na konkrétní objekt. 
 
-_Poznámka:  U instancí v5.X se nesklízí se virtuální sbírky a objekty, které jsou dostupné až ve verzi 7.X (konvoulty, nové sbírky, atd...)
- Sklízecí procesy jsou realizovány jako samostatné kubernetes joby_
+_Poznámka:  U instancí v5.X se nesklízí se virtuální sbírky a objekty, které jsou dostupné až ve verzi 7.X (konvoulty, nové sbírky, atd...)_
+_Poznámka2: Sklízecí procesy jsou realizovány jako samostatné kubernetes joby_
 
 ## Nastavení
 
