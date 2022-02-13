@@ -25,6 +25,7 @@ Druhý typ sklízení je sklízení samotného FOXML. K tomu dochází až při 
 _Poznámka:  U instancí v5.X se nesklízí se virtuální sbírky a objekty, které jsou dostupné až ve verzi 7.X (konvoulty, nové sbírky, atd...)_
 _Poznámka2: Sklízecí procesy jsou realizovány jako samostatné kubernetes joby_
 
+
 ## Nastavení
 
 Pro nastavení je nutno obohatit o autentizaci vůči jednotlivým zdrojů. To je zařízeno konfiguračními proměnými, které jsou tvořeny následujícím způsobem: 
