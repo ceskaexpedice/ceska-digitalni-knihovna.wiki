@@ -14,7 +14,6 @@ Server ČDK slouží pouze jako agregátor metadat a náhledů, vlastní data js
 ![Prava](cdk/Prava.png)
 
 
-
 ## Nastavení
 
 Pro nastavení je nutno obohatit o autentizaci vůči jednotlivým zdrojů. To je zařízeno konfiguračními proměnými, které jsou tvořeny následujícím způsobem: 
