@@ -1,0 +1,1 @@
+   - [ČDK-7.0.2-beta1_cdk](ČDK-7.0.2-beta1_cdk) 
