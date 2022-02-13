@@ -9,10 +9,9 @@ Instalace vychází z plně Krameria 7.0.0-beta1.  Pro bližší informace pros�
 
 ## Řešení práv 
 
-Server ČDK slouží pouze jako agregátor metadat a náhledů, vlastní data jsou uložena na zdrojových instancích K5 a jsou  (při přístupu na titul v ČDK) získávána přímo ze zdrojové instance.  
+Server ČDK slouží pouze jako agregátor metadat a náhledů, vlastní data jsou uložena na zdrojových instancích K5 a jsou  (při přístupu na titul v ČDK) získávána přímo ze zdrojové instance.  Klient pří přístupu na  chráněný objekt je "redirektován" na konkrétní endpoint zdrojového krameria. Viz obrázek
 
 ![Prava](cdk/Prava.png)
-
 
 
 
