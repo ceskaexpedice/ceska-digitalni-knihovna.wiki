@@ -5,7 +5,7 @@ Nová verze ČDK vychází principiálně z verze apliakce Kramerius verze **7.0
 
 ## Instalace 
 
-Instalace vychází z plně Krameria 7.0.0-beta1.  Pro bližší informace je možno navštívit následující [stránku](https://github.com/ceskaexpedice/kramerius/wiki/Kramerius-7-Akubra-instalace-a-konfigurace). Pro běh na infrastruktuře MZK a NK je prosttředí plně kubernetizováno a pro jednotlivé indexy (vyhledávací 'search' index a interní 'processing' index) se používá SolrCloud
+Instalace vychází z plně Krameria 7.0.0-beta1.  Pro bližší informace je možno navštívit následující [stránku](https://github.com/ceskaexpedice/kramerius/wiki/Kramerius-7-Akubra-instalace-a-konfigurace). Pro běh na infrastruktuře MZK a NK je prosttředí plně kubernetizováno a pro jednotlivé indexy (vyhledávací '`search`' index a interní '`processing`' index) se používá SolrCloud
 
 
 ## Řešení práv 
