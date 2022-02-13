@@ -14,8 +14,10 @@ Pro nastavení je nutno obohatit o autentizaci vůči jednotlivým zdrojů. To j
 
 ```
 # nastaveni pro zdroj vc:44679769-b5bb-4ac7-ad27-a0c44698c2ea 
-cdk.collections.sources.44679769-b5bb-4ac7-ad27-a0c44698c2ea.username=xxxx
-cdk.collections.sources.44679769-b5bb-4ac7-ad27-a0c44698c2ea.pswd=yyyy
+cdk.collections.sources.cccccccc-eeee-eeee-eeee-c425cbc51091.baseurl=https://xxxxxx/search
+cdk.collections.sources.c4bb27af-3a51-4ac2-95c7-fd393b489e26.username=xxxx
+cdk.collections.sources.c4bb27af-3a51-4ac2-95c7-fd393b489e26.pswd=yyyy
+cdk.collections.sources.c4bb27af-3a51-4ac2-95c7-fd393b489e26.api=v5
 ```
  
 
