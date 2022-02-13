@@ -7,6 +7,14 @@ Nová verze ČDK vychází principiálně z verze apliakce Kramerius verze **7.0
 
 Instalace vychází z plně Krameria 7.0.0-beta1.  Pro bližší informace prosím navštivte následující [stránku](https://github.com/ceskaexpedice/kramerius/wiki/Kramerius-7-Akubra-instalace-a-konfigurace)
 
+## Řešení práv 
+
+Server ČDK slouží pouze jako agregátor metadat a náhledů, vlastní data jsou uložena na zdrojových instancích K5 a jsou  (při přístupu na titul v ČDK) získávána přímo ze zdrojové instance.  
+
+![Prava](cdk/Prava.png)
+
+
+
 
 ## Nastavení
 
