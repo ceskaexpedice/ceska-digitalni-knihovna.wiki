@@ -20,7 +20,7 @@ Server ČDK slouží pouze jako agregátor metadat a náhledů, vlastní data js
  
 Sklízení dat je rozdělěno do dvou fází. První je sklízení indexu. To využívá nového endpointu vytvořeného v jádře ve verzi 5.7.2. Pokud se ČDK připojuje ke krameriovi verze 7.X, sklízí index tak jak je s tím, že přidává pole které jsou pro ČDK specifické, pokud sklízí verzi krameria 5.7.2 nebo 5.7.3 dochází k transformaci indexu na novější schéma: 
 
-_Poznámka:  Nesklízí se virtuální sbírky z instancí 5.X a sklízení neřeší věci přidané až ve verzi 7, konvoluty, nové sbírky, atd.. _
+_Poznámka:  Nesklízí se virtuální sbírky z instancí 5.X a sklízení neřeší věci přidané až ve verzi 7, konvoluty, nové sbírky, atd..._
 
 Druhý typ sklízení je sklízení samotného FOXML. K tomu dochází až při přístupu uživatele na konkrétní objekt. 
 
