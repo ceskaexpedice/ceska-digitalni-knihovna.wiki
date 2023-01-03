@@ -41,18 +41,19 @@ Poznámka: U přístupu ke chráněným dokumentům byl ctěn principy:
 
 Sklízení dat probíhá pouze sklízením indexu a obohacováním dat, potřebých pouze pro jádro ČDK.  Jední se především o následující data: 
 
-* cdk.sources - seznam všech knihoven, kde je dílo dostupné. Slouží jako informace pro klienta, aby mohl rozhdonout ze které knihovny bude informace podávat. 
+* `cdk.sources` - seznam všech knihoven, kde je dílo dostupné. Slouží jako informace pro klienta, aby mohl rozhdonout ze které knihovny bude informace podávat. 
 
-* cdk.leader - Knihovna která je u daného díla určena jako hlavní. 
-* cdk.licenses - Slouží pouze pro licencovaná díla a uchovává se zde původce licence.  
+* `cdk.leader` - Knihovna která je u daného díla určena jako hlavní. 
+* `cdk.licenses` - Slouží pouze pro licencovaná díla a uchovává se zde původce licence.  
 
-Jednotlivé sklízecí procesy jsou realizovány jako "joby" pod systémem Kubernetes
+Jednotlivé sklízecí procesy jsou realizovány jako "joby" pod systémem Kubernetes.  
+
 
 ## Minimální požadavky na kramerius zapojený v ČDK 
-
+Pro zapojení do systému ČDK je požadována minimální vezrze zdrojové instance v5.7.2. Doporučená verze je 5.8.3 nebo 7.0.4
 
 ## Spojení s registrem krameriů
-
+-- 
 
 ## Rošíření API 
  
