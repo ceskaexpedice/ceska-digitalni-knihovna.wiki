@@ -37,7 +37,7 @@ Poznámka: U přístupu ke chráněným dokumentům byl ctěn principy:
 1. Administrátor má vždy kontrolu nad obsahem zdrojového krameria
 2. Administrátor využívá standardní prostředky platné pro danou instanci. (shibrules u K5, Keycloak u verze K7)
 
-# Sklízení dat 
+## Sklízení dat 
 
 Sklízení dat probíhá pouze sklízením indexu a obohacováním dat, potřebých pouze pro jádro ČDK.  Jední se především o následující data: 
 
@@ -46,18 +46,19 @@ Sklízení dat probíhá pouze sklízením indexu a obohacováním dat, potřeb�
 * cdk.leader - Knihovna která je u daného díla určena jako hlavní. 
 * cdk.licenses - Slouží pouze pro licencovaná díla a uchovává se zde původce licence.  
 
-Jednotlivé sklízecí procesy jsou realizovány jako "joby" pod systémem kubernetes a to z toho důvod
+Jednotlivé sklízecí procesy jsou realizovány jako "joby" pod systémem Kubernetes
 
-# Minimální požadavky na kramerius zapojený v ČDK 
-
-
-# Spojení s registrem krameriů
+## Minimální požadavky na kramerius zapojený v ČDK 
 
 
-# Rozšíření indexu 
+## Spojení s registrem krameriů
 
 
-# Architektura 
+## Rošíření API 
+ 
+
+
+## Architektura 
 - solr cloud 
 - kubernetes / kubernetizovane procesy 
 
