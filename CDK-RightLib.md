@@ -1,3 +1,70 @@
 **Česká digitalní knihovna - RightLib**
 
-Technické řešení 
+# ČDK verze 7.0.2-beta1_cdk
+
+Nová verze ČDK vychází principiálně z verze aplikace Kramerius verze 7.0.3, která je postavena na repositáři Akubra. Základní rozdíl mezi stávající verzí (5.4.2_cdk) a nynější je hlavně v tom, že je kladen důraz především data v indexu nad kterým operuje pouze jeden webový klient. Ten při přístupu na konkrétní titul dostává data ze zdrojového krameria a to buď přesměrováním (režim proxy) nebo forwardováním (režim forward).  
+
+## Režim proxy
+
+Při režimu proxy dostává webový klient při přístupu na konkrétní data (náhledy, OCR, obrázky) odpovědi ve formě přesměrování na zdrojový kramerius. V tomto případě vlastně data ani netečou přes instanci ČDK.    
+
+## Režim forward
+
+Pro poskytování licencovaných děl je mezi zdrojovým krameriem a ČDK vytvořen bezpečný kanál, který umožní komunikaci mezi ČDK serverem a zdrojovým krameriem. ČDK posbírá všechny dostupné informace u uživateli a ty pak putují ke zdrojovému krameriu. 
+
+Sbíráné informace důležité pro autorizační rozhodnutí jsou následující: 
+
+### Atributy z federace EDUID
+
+* [cn](https://www.eduid.cz/cs/tech/attributes/cn)
+* [eduPersonAffiliation](https://www.eduid.cz/cs/tech/attributes/edupersonaffiliation)
+* [eduPersonPrincipalName](https://www.eduid.cz/cs/tech/attributes/edupersonprincipalname)
+* [eduPersonScopedAffiliation](https://www.eduid.cz/cs/tech/attributes/edupersonscopedaffiliation)
+* [eduPersonTargetedID](https://www.eduid.cz/cs/tech/attributes/edupersontargetedid)
+* [eduPersonUniqueId](https://www.eduid.cz/cs/tech/attributes/edupersonuniqueid)
+* [givenName](https://www.eduid.cz/cs/tech/attributes/givenname)
+* [mail](https://www.eduid.cz/cs/tech/attributes/mail)
+* [schacHomeOrganization](https://www.eduid.cz/cs/tech/attributes/schachomeorganization)
+* [sn](https://www.eduid.cz/cs/tech/attributes/sn)
+* [unstructuredName](https://www.eduid.cz/cs/tech/attributes/unstructuredname)
+
+Z informací dostupných v rámci runtime posílá jádro ČDK ke zdrojovému krameriu ještě IP adresu.  Všechny tyto informace se používají ve zdrojovém krameriu pro autorizační rozhodnutí.  U instance **K5** jsou informace používány současně se souborem shibrules.txt viz stránka o [konfiguraci krameria](https://github.com/ceskaexpedice/kramerius/wiki/Shibboleth). 
+
+Pokud je na druhé straně instance verze **K7**, pak autorizace jede pomocí serveru [Keycloak](https://www.keycloak.org/) a uživatel se vytváří při 
+přístupu na chráněný zdroj a zařadí se do jedné ze skupin definovaných keycloakem. Skupiny pak slouží jako "nositelky" rolí a "atributů", které uživatel přistupující do krameria automaticky zdědí. 
+
+Poznámka: U přístupu ke chráněným dokumentům byl ctěn principy:  
+1. Administrátor má vždy kontrolu nad obsahem zdrojového krameria
+2. Administrátor využívá standardní prostředky platné pro danou instanci. (shibrules u K5, Keycloak u verze K7)
+
+# Sklízení dat 
+
+Sklízení dat probíhá pouze sklízením indexu a obohacováním dat, potřebých pouze pro jádro ČDK.  Jední se především o následující data: 
+
+* cdk.sources - seznam všech knihoven, kde je dílo dostupné. Slouží jako informace pro klienta, aby mohl rozhdonout ze které knihovny bude informace podávat. 
+
+* cdk.leader - Knihovna která je u daného díla určena jako hlavní. 
+* cdk.licenses - Slouží pouze pro licencovaná díla a uchovává se zde původce licence.  
+
+Jednotlivé sklízecí procesy jsou realizovány jako "joby" pod systémem kubernetes a to z toho důvod
+
+# Minimální požadavky na kramerius zapojený v ČDK 
+
+
+# Spojení s registrem krameriů
+
+
+# Rozšíření indexu 
+
+
+# Architektura 
+- solr cloud 
+- kubernetes / kubernetizovane procesy 
+
+
+ 
+
+
+
+
+
