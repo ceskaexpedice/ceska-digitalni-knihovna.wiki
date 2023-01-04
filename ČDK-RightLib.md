@@ -62,9 +62,44 @@ Pro zapojení do systému ČDK je požadována minimální vezrze zdrojové inst
 
 Pokud je instance vyhodnocena jako nedostupná, je dočasně vyřazena z ČDK.  
 
-
 ## Rošíření API 
- 
+
+ČDK podporuje stejné klientské API popsané [zde](https://github.com/ceskaexpedice/kramerius/wiki/API-v7#client-api).  U ČDK je možno ještě využít endpointy prefixované danou knihovnou tedy. 
+
+Volání podá informace o titulu vztažené k hlavní digitální knihovně uvedené v indexu v poli `cdk.leader`
+
+`GET /api/client/v7.0/items/{pid}/info `
+
+Pokud je to pro konrétní knihovnu, pak to vypadá následonvě: 
+
+`GET /api/client/v7.0/items/{lib}/{pid}/info `
+
+Příklady volání: 
+
+1. `GET https://cdk-client-devel.k7-test.mzk.cz/search/api/client/v7.0/items/uuid:075f1320-d6ee-11e5-9ce1-005056827e51/info`
+2. `GET https://cdk-client-devel.k7-test.mzk.cz/search/api/client/v7.0/items/mzk/uuid:075f1320-d6ee-11e5-9ce1-005056827e51/info`
+3. `GET https://cdk-client-devel.k7-test.mzk.cz/search/api/client/v7.0/items/knav/uuid:075f1320-d6ee-11e5-9ce1-005056827e51/info`
+
+Podobě obohaceny info endpointy: 
+info:
+ * `GET /api/client/v7.0/items/{pid}/info`
+ * `GET /api/client/v7.0/items/{lib}/{pid}/info`
+ * `GET /api/client/v7.0/items/{pid}/info/data`
+ * `GET /api/client/v7.0/items/{lib}/{pid}/info/data`
+ * `GET /api/client/v7.0/items/{pid}/info/structure`
+ * `GET /api/client/v7.0/items/{lib}/{pid}/info/structure`
+ * `GET /api/client/v7.0/items/{pid}/info/image`
+ * `GET /api/client/v7.0/items/{lib}/{pid}/info/image`
+ * `GET /api/client/v7.0/items/{pid}/info/providedByLicenses`
+ * `GET /api/client/v7.0/items/{lib}/{pid}/info/providedByLicenses`  - poznámka: Endponit funguje jenom pokud je zdrojová knihovna nastavena v režimu **forward**
+
+metadata:
+
+ * HEAD/GET /api/client/v7.0/items/{pid}/ocr/text
+ * HEAD/GET /api/client/v7.0/items/{lib}/{pid}/ocr/text
+ * HEAD/GET /api/client/v7.0/items/{pid}/ocr/alto
+ * HEAD/GET /api/client/v7.0/items/{lib}/{pid}/ocr/alto
+
 
 
 ## Architektura 
