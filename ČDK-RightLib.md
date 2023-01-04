@@ -95,11 +95,10 @@ info:
 
 metadata:
 
- * HEAD/GET /api/client/v7.0/items/{pid}/ocr/text
- * HEAD/GET /api/client/v7.0/items/{lib}/{pid}/ocr/text
- * HEAD/GET /api/client/v7.0/items/{pid}/ocr/alto
- * HEAD/GET /api/client/v7.0/items/{lib}/{pid}/ocr/alto
-
+ * `HEAD/GET /api/client/v7.0/items/{pid}/ocr/text`
+ * `HEAD/GET /api/client/v7.0/items/{lib}/{pid}/ocr/text`
+ * `HEAD/GET /api/client/v7.0/items/{pid}/ocr/alto`
+ * `HEAD/GET /api/client/v7.0/items/{lib}/{pid}/ocr/alto`
 
 
 ## Architektura 
