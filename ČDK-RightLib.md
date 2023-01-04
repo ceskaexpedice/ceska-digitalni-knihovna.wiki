@@ -54,7 +54,7 @@ Poznámka: V rámci vývojových schůzek probíhaly debaty ohledně algoritmu u
 
 ## Minimální požadavky na kramerius zapojený v ČDK 
 
-Pro zapojení do systému ČDK je požadována minimální vezrze zdrojové instance verze **`5.7.2`**. Doporučená verze je **`5.8.3`** nebo **`7.0.4`**
+Pro zapojení do systému ČDK je požadována minimální vezrze zdrojové instance verze **`5.7.2`**. Doporučená verze je **`5.8.3`** nebo **`7.0.14`**
 
 ## Spojení s registrem krameriů
 
