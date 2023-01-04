@@ -49,7 +49,7 @@ Sklízení dat probíhá pouze sklízením indexu a obohacováním dat, potřeb�
 
 Jednotlivé sklízecí procesy jsou realizovány jako "joby" pod systémem Kubernetes.  
 
-Poznámka: V rámci vývojových schůzek probíhaly debaty ohledně algoritmu určení hlavní knihovny pro konkrétní titul. To vyústilo v následující dokument. 
+Poznámka: V rámci vývojových schůzek probíhaly debaty ohledně algoritmu určení hlavní knihovny pro konkrétní titul. To vyústilo v následující [dokument](https://docs.google.com/document/d/19zOWeQ0XPSI086Imr1P7D9uwlTiMeQK11r8GZniWTM8/edit?usp=sharing). 
 
 
 ## Minimální požadavky na kramerius zapojený v ČDK 
