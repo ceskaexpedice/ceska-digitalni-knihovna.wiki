@@ -100,6 +100,14 @@ metadata:
  * `HEAD/GET /api/client/v7.0/items/{pid}/ocr/alto`
  * `HEAD/GET /api/client/v7.0/items/{lib}/{pid}/ocr/alto`
 
+obrázky:
+ * `HEAD/GET /api/client/v7.0/items/{pid}/image`
+ * `HEAD/GET /api/client/v7.0/items{lib}/{pid}/image`
+ * `GET /api/client/v7.0/items/{pid}/image/thumb`
+ * `GET /api/client/v7.0/items{lib}/{pid}/image/thumb`
+ * `GET /api/client/v7.0/items/{pid}/image/preview`
+ * `GET /api/client/v7.0/items/{lib}/{pid}/image/preview`
+
 
 ## Architektura 
 - solr cloud 
