@@ -34,12 +34,13 @@ Pokud je na druhé straně instance verze **K7**, pak autorizace jede pomocí se
 přístupu na chráněný zdroj a zařadí se do jedné ze skupin definovaných keycloakem. Skupiny pak slouží jako "nositelky" rolí a "atributů", které uživatel přistupující do krameria automaticky zdědí. 
 
 Poznámka: U přístupu ke chráněným dokumentům byl ctěn principy:  
+
 1. Administrátor má vždy kontrolu nad obsahem zdrojového krameria
 2. Administrátor využívá standardní prostředky platné pro danou instanci. (shibrules u K5, Keycloak u verze K7)
 
 ## Sklízení dat 
 
-Sklízení dat probíhá pouze sklízením indexu a obohacováním dat, potřebých pouze pro jádro ČDK.  Jední se především o následující data: 
+Sklízení dat probíhá pouze sklízením indexu a obohacováním dat, potřebých pouze pro jádro ČDK.  Jedná se především o následující: 
 
 * `cdk.sources` - seznam všech knihoven, kde je dílo dostupné. Slouží jako informace pro klienta, aby mohl rozhdonout ze které knihovny bude informace podávat. 
 
@@ -48,12 +49,19 @@ Sklízení dat probíhá pouze sklízením indexu a obohacováním dat, potřeb�
 
 Jednotlivé sklízecí procesy jsou realizovány jako "joby" pod systémem Kubernetes.  
 
+Poznámka: V rámci vývojových schůzek probíhaly debaty ohledně algoritmu určení hlavní knihovny pro konkrétní titul. To vyústilo v následující dokument. 
+
 
 ## Minimální požadavky na kramerius zapojený v ČDK 
-Pro zapojení do systému ČDK je požadována minimální vezrze zdrojové instance verze **`5.7.2`**. Doporučená verze je **`5.8.3`** nebo `**7.0.4**`
+
+Pro zapojení do systému ČDK je požadována minimální vezrze zdrojové instance verze **`5.7.2`**. Doporučená verze je **`5.8.3`** nebo **`7.0.4`**
 
 ## Spojení s registrem krameriů
--- 
+
+ČDK je závislá na datech ze zdrojových krameriů. Z toho důvodu je nutno monitorovat stav jednotlivých instancí, případně je deaktivovat.  Informace o dostupnosti je získávána z portálu [https://registr.digitalniknihovna.cz/](https://registr.digitalniknihovna.cz/)
+
+Pokud je instance vyhodnocena jako nedostupná, je dočasně vyřazena z ČDK.  
+
 
 ## Rošíření API 
  
