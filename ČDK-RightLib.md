@@ -110,12 +110,6 @@ obrázky:
 
 
 ## Architektura 
-- solr cloud 
-- kubernetes / kubernetizovane procesy 
-
-
- 
-
 
 
 
