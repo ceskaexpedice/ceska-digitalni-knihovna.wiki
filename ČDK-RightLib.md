@@ -50,7 +50,7 @@ Jednotlivé sklízecí procesy jsou realizovány jako "joby" pod systémem Kuber
 
 
 ## Minimální požadavky na kramerius zapojený v ČDK 
-Pro zapojení do systému ČDK je požadována minimální vezrze zdrojové instance v5.7.2. Doporučená verze je 5.8.3 nebo 7.0.4
+Pro zapojení do systému ČDK je požadována minimální vezrze zdrojové instance verze **`5.7.2`**. Doporučená verze je **`5.8.3`** nebo `**7.0.4**`
 
 ## Spojení s registrem krameriů
 -- 
