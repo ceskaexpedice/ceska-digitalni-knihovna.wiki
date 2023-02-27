@@ -172,7 +172,7 @@ spec:
           - name: ITERATION_PASS
             value: "iternat_pass"
           # Timestamp url pro ukladani casu spousteni inkrementalniho prirustku
-		  - name: TIMESTAMP_URL
+          - name: TIMESTAMP_URL
             value: "https://api.ceskadigitalniknihovna.cz/search/api/admin/v7.0/connected"
 
         imagePullPolicy: Always
