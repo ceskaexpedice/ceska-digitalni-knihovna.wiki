@@ -191,7 +191,7 @@ Zdrojový kramerius musí být registrován v registru kramériů. V ČDK pak fi
 
 ### Vytvoření uživatele
 
-Zdrojový kramerius musí mít vytvořeného uživatele s rolí, která má povolenou akci `CDK_EXPORT`. 
+Zdrojový kramerius musí mít vytvořeného uživatele s rolí, která má povolenou akci `EXPORT_CDK_REPLICATIONS`. 
 
 
 
