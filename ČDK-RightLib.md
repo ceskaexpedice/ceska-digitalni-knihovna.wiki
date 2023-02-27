@@ -176,7 +176,7 @@ spec:
             value: "https://api.ceskadigitalniknihovna.cz/search/api/admin/v7.0/connected"
 
         imagePullPolicy: Always
-		restartPolicy: Never          
+	restartPolicy: Never          
 
 ```
 
