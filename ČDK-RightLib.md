@@ -78,7 +78,7 @@ spec:
           # Cilova adresa solr cloudu
           - name: DESTINATION_URL
             value: "destination_url"
-          # Konfigurace. Jedna se o popisny xml soubor pro
+          # Konfigurace. Popisny soubor ktery definuje parametry sklizeni (pocet vlaken, manipulaci s poli pri sklizni atd..)
           - name: CONFIG_SOURCE
             value: "/cz/incad/kramerius/services/workers/replicate/configurations/default_k5.xml"
           # Uzivatel pripojujici se na endpoint krameria
@@ -118,7 +118,7 @@ spec:
           # Cilova adresa solr cloudu
           - name: DESTINATION_URL
             value: "destination_url"
-          # Konfigurace. Jedna se o popisny xml soubor pro
+          # Konfigurace. Popisny soubor ktery definuje parametry sklizeni (pocet vlaken, manipulaci s poli pri sklizni atd..)
           - name: CONFIG_SOURCE
             value: "/cz/incad/kramerius/services/workers/replicate/configurations/default_k7.xml"
           # Uzivatel pripojujici se na endpoint krameria
@@ -162,9 +162,9 @@ spec:
           # Cilova adresa solr cloudu
           - name: DESTINATION_URL
             value: "destination_url"
-          # Konfigurace. Jedna se o popisny xml soubor pro
+          # Konfigurace  pro updates; Pro K7 pouzijte /cz/incad/kramerius/services/workers/periodicupdates/configurations/defult_k7-update.xml
           - name: CONFIG_SOURCE
-            value: "/cz/incad/kramerius/services/workers/periodicupdates/configurations/defult_k5-update.xml.xml"/default_k5.xml"
+            value: "/cz/incad/kramerius/services/workers/periodicupdates/configurations/defult_k5-update.xml"
           # Uzivatel pripojujici se na endpoint krameria
           - name: ITERATION_USER
             value: "iteration_user"
