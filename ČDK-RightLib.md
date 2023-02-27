@@ -59,14 +59,14 @@ Sklízí se ve dvou fázích, první je iniciální sklizeň, kdy se zkopíruje 
 apiVersion: batch/v1
 kind: Job
 metadata:
-  name: cdkprocess-mlp
+  name: cdkprocess-<acronym_dl>
 spec:
   template:
     metadata:
-      name: cdkprocess-pod-mlp
+      name: cdkprocess-pod-<acronym_dl>
     spec:
       containers:
-      - name: cdkprocesses-mlp
+      - name: cdkprocesses-<acronhym_mlp>
         image: docker.io/pavelstastny/cdkprocesses:7.2.2
         env:
           # Akronym digitalni knihovny, propaguje se do indexu, musi korensopdovat se zkratkou v registru krameriu
@@ -74,7 +74,7 @@ spec:
             value: "acronym"
           # Adresa zdrojoveho krameria
           - name: ITERATION_URL
-            value: "https://kramerius4.acronym.cz/search/api/v4.6/cdk/solr"
+            value: "https://kramerius.<acronym_dl>.cz/search/api/v4.6/cdk/solr"
           # Cilova adresa solr cloudu
           - name: DESTINATION_URL
             value: "destination_url"
@@ -92,6 +92,49 @@ spec:
       restartPolicy: Never
 
 ```
+
+A pro K7:
+
+```yaml
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: cdkprocess-<acronym_dl>
+spec:
+  template:
+    metadata:
+      name: cdkprocess-pod-<acronym_dl>
+    spec:
+      containers:
+      - name: cdkprocesses-<acronhym_mlp>
+        image: docker.io/pavelstastny/cdkprocesses:7.2.2
+        env:
+          # Akronym digitalni knihovny, propaguje se do indexu, musi korensopdovat se zkratkou v registru krameriu
+          - name: ITERATION_DL
+            value: "acronym"
+          # Adresa zdrojoveho krameria
+          - name: ITERATION_URL
+            value: "https://kramerius.<acronym_dl>.cz/search/api/v4.6/cdk/solr"
+          # Cilova adresa solr cloudu
+          - name: DESTINATION_URL
+            value: "destination_url"
+          # Konfigurace. Jedna se o popisny xml soubor pro
+          - name: CONFIG_SOURCE
+            value: "/cz/incad/kramerius/services/workers/replicate/configurations/default_k7.xml"
+          # Uzivatel pripojujici se na endpoint krameria
+          - name: ITERATION_USER
+            value: "iteration_user"
+          # Heslo por uzivtele
+          - name: ITERATION_PASS
+            value: "iternat_pass"
+
+        imagePullPolicy: Always
+      restartPolicy: Never
+
+```
+
+Poté je potřeba nastavit joby pro inkrementální přírustky. Ty se definují jako Kubernetes cronjoby: 
+
 
  
 
