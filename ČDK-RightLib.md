@@ -51,6 +51,50 @@ Jednotlivé sklízecí procesy jsou realizovány jako "joby" pod systémem Kuber
 
 Poznámka: V rámci vývojových schůzek probíhaly debaty ohledně algoritmu určení hlavní knihovny pro konkrétní titul. To vyústilo v následující [dokument](https://docs.google.com/document/d/19zOWeQ0XPSI086Imr1P7D9uwlTiMeQK11r8GZniWTM8/edit?usp=sharing). 
 
+### Příklad definování sklízení jednotlivé knihovny
+
+Sklízí se ve dvou fázích, první je iniciální sklizeň, kdy se zkopíruje celý obsah zdrojového indexu. Toto se řeší jobem v Kubernetes.  Příklad takového jobu pro K5 může vypadat následovně: 
+
+```yaml
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: cdkprocess-mlp
+spec:
+  template:
+    metadata:
+      name: cdkprocess-pod-mlp
+    spec:
+      containers:
+      - name: cdkprocesses-mlp
+        image: docker.io/pavelstastny/cdkprocesses:7.2.2
+        env:
+          # Akronym digitalni knihovny, propaguje se do indexu, musi korensopdovat se zkratkou v registru krameriu
+          - name: ITERATION_DL
+            value: "acronym"
+          # Adresa zdrojoveho krameria
+          - name: ITERATION_URL
+            value: "https://kramerius4.acronym.cz/search/api/v4.6/cdk/solr"
+          # Cilova adresa solr cloudu
+          - name: DESTINATION_URL
+            value: "destination_url"
+          # Konfigurace. Jedna se o popisny xml soubor pro
+          - name: CONFIG_SOURCE
+            value: "/cz/incad/kramerius/services/workers/replicate/configurations/default_k5.xml"
+          # Uzivatel pripojujici se na endpoint krameria
+          - name: ITERATION_USER
+            value: "iteration_user"
+          # Heslo por uzivtele
+          - name: ITERATION_PASS
+            value: "iternat_pass"
+
+        imagePullPolicy: Always
+      restartPolicy: Never
+
+```
+
+ 
+
 
 ## Minimální požadavky na kramerius zapojený v ČDK 
 
