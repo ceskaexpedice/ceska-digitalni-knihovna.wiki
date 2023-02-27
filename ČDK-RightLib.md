@@ -47,7 +47,7 @@ Sklízení dat probíhá pouze sklízením indexu a obohacováním dat, potřeb�
 * `cdk.leader` - Knihovna která je u daného díla určena jako hlavní. 
 * `cdk.licenses` - Slouží pouze pro licencovaná díla a uchovává se zde původce licence.  
 
-Jednotlivé sklízecí procesy jsou realizovány jako "joby" pod systémem Kubernetes.  
+Jednotlivé sklízecí procesy jsou realizovány jako ["joby"](https://kubernetes.io/docs/concepts/workloads/controllers/job/) a ["cronjoby"](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/)  pod systémem Kubernetes.  
 
 Poznámka: V rámci vývojových schůzek probíhaly debaty ohledně algoritmu určení hlavní knihovny pro konkrétní titul. To vyústilo v následující [dokument](https://docs.google.com/document/d/19zOWeQ0XPSI086Imr1P7D9uwlTiMeQK11r8GZniWTM8/edit?usp=sharing). 
 
