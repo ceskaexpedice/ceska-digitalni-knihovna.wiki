@@ -133,7 +133,9 @@ spec:
 
 ```
 
-Poté je potřeba nastavit joby pro inkrementální přírustky. Ty se definují jako Kubernetes cronjoby: 
+Poté je potřeba nastavit inkrementální přírustky. Ty se definují jako Kubernetes cronjoby: 
+
+
 
 
  
