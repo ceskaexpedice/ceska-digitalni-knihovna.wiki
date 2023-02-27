@@ -133,8 +133,9 @@ spec:
 
 ```
 
-Poté je potřeba nastavit inkrementální přírustky. Ty se definují jako Kubernetes cronjoby: 
+#### Přírustky
 
+Poté je potřeba nastavit inkrementální přírustky. Ty se definují jako Kubernetes cronjoby: 
 
 ```yaml
 apiVersion: batch/v1
