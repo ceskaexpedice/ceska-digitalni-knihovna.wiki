@@ -136,9 +136,49 @@ spec:
 Poté je potřeba nastavit inkrementální přírustky. Ty se definují jako Kubernetes cronjoby: 
 
 
+```yaml
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: <acronym_dl>_update
+spec:
+  schedule: "0 0 * * *"
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          containers:
+    spec:
+      containers:
+      - name: cdkprocesses-<acronhym_dl>
+        image: docker.io/pavelstastny/cdkprocesses:7.2.2
+        env:
+          # Akronym digitalni knihovny, propaguje se do indexu, musi korensopdovat se zkratkou v registru krameriu
+          - name: ITERATION_DL
+            value: "acronym"
+          # Adresa zdrojoveho krameria
+          - name: ITERATION_URL
+            value: "https://kramerius.<acronym_dl>.cz/search/api/v4.6/cdk/solr"
+          # Cilova adresa solr cloudu
+          - name: DESTINATION_URL
+            value: "destination_url"
+          # Konfigurace. Jedna se o popisny xml soubor pro
+          - name: CONFIG_SOURCE
+            value: "/cz/incad/kramerius/services/workers/periodicupdates/configurations/defult_k5-update.xml.xml"/default_k5.xml"
+          # Uzivatel pripojujici se na endpoint krameria
+          - name: ITERATION_USER
+            value: "iteration_user"
+          # Heslo por uzivtele
+          - name: ITERATION_PASS
+            value: "iternat_pass"
+          # Timestamp url pro ukladani casu spousteni inkrementalniho prirustku
+		  - name: TIMESTAMP_URL
+            value: "https://api.ceskadigitalniknihovna.cz/search/api/admin/v7.0/connected"
 
+        imagePullPolicy: Always
+		restartPolicy: Never          
 
- 
+```
 
 
 ## Minimální požadavky na kramerius zapojený v ČDK 
