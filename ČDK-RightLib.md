@@ -176,7 +176,7 @@ spec:
             value: "https://api.ceskadigitalniknihovna.cz/search/api/admin/v7.0/connected"
 
         imagePullPolicy: Always
-	restartPolicy: Never          
+        restartPolicy: Never          
 
 ```
 
@@ -188,6 +188,10 @@ Pro zapojení do systému ČDK je požadována minimální vezrze zdrojové inst
 
 ### Registr kramériů
 Zdrojový kramerius musí být registrován v registru kramériů. V ČDK pak figuruje pod zkratkou přiřazenou registrem. 
+
+### Vytvoření uživatele
+
+Zdrojový kramerius musí mít vytvořeného uživatele s rolí, která má povolenou akci `CDK_EXPORT`. 
 
 
 
