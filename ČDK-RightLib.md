@@ -181,9 +181,15 @@ spec:
 ```
 
 
-## Minimální požadavky na kramerius zapojený v ČDK 
+## Náležitosti nutné pro zapojení do ČDK 
 
+### Verze
 Pro zapojení do systému ČDK je požadována minimální vezrze zdrojové instance verze **`5.7.2`**. Doporučená verze je **`5.8.3`** nebo **`7.0.14`**
+
+### Registr kramériů
+Zdrojový kramerius musí být registrován v registru kramériů. V ČDK pak figuruje pod zkratkou přiřazenou registrem. 
+
+
 
 ## Spojení s registrem krameriů
 
