@@ -172,8 +172,8 @@ root@stroj:~# openssl x509 -req -in /usr/local/etc/ssl/certs/ceskadigitalnikniho
 ```
 
 7. Upravit konfiguraci jádra Krameria -> povolit autorizační endpoint jádra
-
-odkomentovat v konfiguračním souboru web.xml:
+ 
+U instance K5 je nutno odkomentovat v konfiguračním souboru web.xml:
 
 `kramerius@stroj:~$ vim $CATALINA_BASE/webapps/search/WEB-INF/web.xml`
 
