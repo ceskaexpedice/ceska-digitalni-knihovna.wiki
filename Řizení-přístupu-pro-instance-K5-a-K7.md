@@ -18,7 +18,7 @@ cdk.keycloak.adminpass=<admin_user>
 
 * V keycloaku vytvořit skupiny, které budou reprezentovat skupiny přistupujících uživatelů 
 
-Každá skupina bude mít sadu atributů a roli. Pomocí atributů se uživatel ze serveru ČDK "ztotožní" s nějakou skupinou a od této skupiny získá roli. Ta je důležitá pro rozhodování o přístupu a přidělených licencích uživatele. 
+Každá skupina bude mít sadu atributů a roli. Pomocí atributů se uživatel ze serveru ČDK "ztotožní" s nějakou skupinou a od této skupiny získá asociované role. Ta je důležitá pro rozhodování o přístupu a přidělených licencích uživatele. 
 
 Přiklad: 
 
