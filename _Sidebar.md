@@ -5,3 +5,5 @@
       - [Proxy](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/%C4%8CDK-RightLib#re%C5%BEim-proxy)
       - [Forward](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/%C4%8CDK-RightLib#re%C5%BEim-forward)
     - [Nastaveni chraneneho kanalu](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/Zabezpečená-komunikace-chráněný-kanál)
+    - [Řízení přístupu v samotných instancích](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/%C5%98izen%C3%AD-p%C5%99%C3%ADstupu-pro-instance-K5-a-K7)
+
