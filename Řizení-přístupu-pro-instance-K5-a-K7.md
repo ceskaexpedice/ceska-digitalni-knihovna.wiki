@@ -33,5 +33,26 @@ Po spuštění by se v logu měly objevovat opakující hlášky o rozpoznaných
 03-Mar-2023 08:31:39.432 INFO [cz.incad.kramerius.processes.cdk.KeycloakCDKCache-thread] cz.incad.kramerius.processes.cdk.KeycloakCDKCache.setGroups Recognized groups for cdk:[cdk_dnnto, cdk_knav]
 ```
 
+Skupině přiřadíme atributy. V případě přístupu na dnnto dokument bude stačit, když bude do skupiny přiřazený každý uživatel, který má vyplněný atribut `affiliation = .*member.* `  
+
+![image](https://user-images.githubusercontent.com/675753/229026388-d6f6bc93-b065-4c47-a1a2-73039d1f14ff.png)
+
+Skupina pak přiřadíme roli `dnnt_users`
+
+![image](https://user-images.githubusercontent.com/675753/229026460-7aa1a6bf-6a74-4d13-9964-cfb6a5a67457.png)
+
+
+Pokud je takto nastavený keycloak a uživatel přistupuje přes ČDK, mělo by se ve zdrojové instanci objevovat následující hlášky o uživateli: 
+
+```
+30-Mar-2023 08:57:33.351 INFO [http-nio-8080-exec-8] cz.incad.kramerius.auth.thirdparty.keycloack.cdk.CDKUserSupport.createUserWrapper Associated group with user is [cdk_dnnto]
+```
+
+V keycloaku by se měl objevit uživatel s prefixem _cdk_, který je členem dané skupiny:
+![image](https://user-images.githubusercontent.com/675753/229028726-31ff690f-82a1-4a93-a9a8-abacfed61361.png)
+
+ 
+ 
+
 
  
