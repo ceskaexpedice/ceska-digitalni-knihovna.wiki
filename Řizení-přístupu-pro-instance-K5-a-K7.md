@@ -20,7 +20,7 @@ cdk.keycloak.adminpass=<admin_user>
 
 Každá skupina bude mít sadu atributů a roli. Pomocí atributů se uživatel ze serveru ČDK "ztotožní" s nějakou skupinou a od této skupiny získá asociované role. Ta je důležitá pro rozhodování o přístupu a přidělených licencích uživatele. 
 
-Přiklad standardního nastavení: 
+### Přiklad standardního nastavení: 
 
 Předpokládejme, že máme definovanou roli `dnnt_users`, která má právo číst dokumenty s licencí `dnnto` a chceme tuto roli propagovat pro uživatele přistupující přes ČdK.  Vytvoříme skupinu pro uživatele 
 
