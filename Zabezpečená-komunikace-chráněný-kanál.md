@@ -91,10 +91,9 @@ root@stroj:~# openssl x509 -req -in /usr/local/etc/ssl/certs/ceskadigitalnikniho
 5. Privátní klíč a certifikát klienta, vytvořené v bodu 4, předat bezpečným způsobem správci ČDK (kontakty podchycené v příslušné smlouvě).
 Certifikáty je možno poslat ve formátu zašifrovaného zipu s následující strukturou: 
 
- ```
 ![image](https://user-images.githubusercontent.com/675753/233322210-c5b380db-d6dd-4cd0-ae83-3023b1dd305a.png)
 
- ```
+ 
 Heslo k zipu pak je možno poslat samosatně, například formou SMS pověřené osobě. 
 
 
