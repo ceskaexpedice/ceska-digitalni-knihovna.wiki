@@ -1,6 +1,6 @@
 ## Zabezpečená komunikace/chráněný kanál
 
-Poskytování chráněného obsahu mezi ČDK a jednotlivými instancemi krameria je zabezpečeno tzv. chráněným kanálem. Jedná se endpoint povolený na straně zdrojové instance, který je dostupný pouze pomocí klientského certifikátu.  Vytvoření chráněného kanálu je pro K5 i K7 stejné. Pro K5 je vyžadována verze **`5.8.3`** a vyšší.  Zde je stručný popis vytvoření: 
+Poskytování chráněného obsahu mezi ČDK a jednotlivými instancemi krameria je zabezpečeno tzv. chráněným kanálem. Jedná se endpoint povolený na straně zdrojové instance, který je dostupný pouze pomocí klientského certifikátu.  Vytvoření chráněného kanálu je pro K5 i K7 stejné. Pro K5 je vyžadována verze **`5.8.3`** a vyšší.  Zde je stručný popis vytvoření (návod platí pro distribuci `Debian GNU/Linux`): 
  
 Poznámka: doménu `domena.nekde.cz` nahradit doménou, pod kterou běží/poběží instance Krameria s příslušným endpointem.
 
@@ -188,6 +188,12 @@ cdk.secured.channel=true
 `kramerius@stroj:~$ vim $CATALINA_BASE/webapps/search/WEB-INF/web.xml`
 
 ![web xml-00](https://user-images.githubusercontent.com/8750622/223075879-57888136-4e8e-45b3-9c10-883e7125015e.png)
+
+
+8. Zákázat komunikaci přes API `/search/api/v5.0/cdk/forward/*` ze standardního prostředí. Konfigurace pro server Apache může být konfigurace následující:
+
+1. K5  - `ProxyPass /search/api/v5.0/cdk/forward/* !`
+2. K7  - `ProxyPass /search/api/cdk/v7.0/forward/* !`
 
 
 Restart instance Krameria a testování.
