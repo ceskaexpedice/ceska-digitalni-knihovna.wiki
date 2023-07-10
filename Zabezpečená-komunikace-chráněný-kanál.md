@@ -192,8 +192,8 @@ cdk.secured.channel=true
 
 8. Zákázat komunikaci přes API `/search/api/v5.0/cdk/forward/*` ze standardního prostředí. Konfigurace pro server Apache může být konfigurace následující:
 
-1. K5  - `ProxyPass /search/api/v5.0/cdk/forward/* !`
-2. K7  - `ProxyPass /search/api/cdk/v7.0/forward/* !`
+   -  K5  - `ProxyPass /search/api/v5.0/cdk/forward/* !`
+   - K7  - `ProxyPass /search/api/cdk/v7.0/forward/* !`
 
 
 Restart instance Krameria a testování.
