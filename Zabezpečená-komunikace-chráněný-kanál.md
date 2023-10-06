@@ -14,7 +14,7 @@ root@stroj:~# chown -R 0.0 /usr/local/etc/ssl
 
 root@stroj:~# chown -R 0.ssl-cert /usr/local/etc/ssl/private
 
-root@stroj:~# chmod 750 /usr/local/etc/private
+root@stroj:~# chmod 750 /usr/local/etc/ssl/private
 ```
 
 2. Vytvoření lokální certifikační autority (dále jen CA), která bude pak použita pro podepsání certifikátů pro server a ČDK harvester:
