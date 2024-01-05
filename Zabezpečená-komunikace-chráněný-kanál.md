@@ -150,6 +150,28 @@ Heslo k zipu pak je možno poslat samosatně, například formou SMS pověřené
             ProxyIOBufferSize 65536
         </IfModule>
 
+
+
+        # Nastaveni pro Kramerius 5  
+        <LocationMatch "^/api/cdk/v7.0/forward/(.*)$">
+            SSLOptions +StdEnvVars
+            <RequireAll>
+                <RequireAny>
+                    Require expr %{SSL_CLIENT_S_DN_CN} == "ceskadigitalniknihovna.cz"
+                    Require expr %{SSL_CLIENT_S_DN_CN} == "czechdigitallibrary.cz"
+                </RequireAny>
+            </RequireAll>
+            <IfModule mod_proxy_http.c>
+                ProxyPreserveHost On
+
+                # Nastaveni pro K7
+                ProxyPass "http://localhost:8080/search/api/cdk/v7.0/forward/$1" retry=5
+                ProxyPassReverse "http://localhost:8080/api/cdk/v7.0/forward/$1"
+
+            </IfModule>
+        </LocationMatch>
+
+        # Nastaveni pro Kramerius 5  
         <LocationMatch "^/search/api/v5.0/cdk/forward/(.*)$">
             SSLOptions +StdEnvVars
             <RequireAll>
@@ -169,12 +191,18 @@ Heslo k zipu pak je možno poslat samosatně, například formou SMS pověřené
             </IfModule>
         </LocationMatch>
 
+        # Pro K5 
         <IfModule mod_rewrite.c>
             RewriteEngine On
-
             RewriteRule "^/search/api/v5.0/cdk/forward$" "https://%{HTTP_HOST}/search/api/v5.0/cdk/forward/" [R=301,L]
-
         </IfModule>
+
+        # Pro K7  
+        <IfModule mod_rewrite.c>
+            RewriteEngine On
+            RewriteRule "^/search/api/cdk/v7.0/forward$" "https://%{HTTP_HOST}/search/api/cdk/v7.0/forward/" [R=301,L]
+        </IfModule>
+
 
     </VirtualHost>
 
