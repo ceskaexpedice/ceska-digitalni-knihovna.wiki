@@ -166,22 +166,13 @@ Heslo k zipu pak je možno poslat samosatně, například formou SMS pověřené
                 ProxyPass "http://localhost:8080/search/api/v5.0/cdk/forward/$1" retry=5
                 ProxyPassReverse "http://localhost:8080/search/api/v5.0/cdk/forward/$1"
 
-                # Nastaveni pro K7
-                
-                ProxyPass "http://localhost:8080/search/api/cdk/v7.0/forward/$1" retry=5
-                ProxyPassReverse "http://localhost:8080/api/cdk/v7.0/forward/$1"
-
             </IfModule>
         </LocationMatch>
 
         <IfModule mod_rewrite.c>
             RewriteEngine On
 
-            # Nastaveni K5
             RewriteRule "^/search/api/v5.0/cdk/forward$" "https://%{HTTP_HOST}/search/api/v5.0/cdk/forward/" [R=301,L]
-
-            # Nastaveni pro K7
-            RewriteRule "^/search/api/cdk/v7.0/forward$" "https://%{HTTP_HOST}/search/api/v5.0/cdk/forward/" [R=301,L]
 
         </IfModule>
 
