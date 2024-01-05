@@ -230,8 +230,9 @@ cdk.secured.channel=true
 Restart instance Krameria a testování.
 
 **Otestovani funkcnosti:**
-
-`curl --cert /usr/local/etc/ssl/certs/ceskadigitalniknihovna.cz.crt --key /usr/local/etc/ssl/private/ceskadigitalniknihovna.cz.key --cacert /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.crt  https://cdk-auth.domena.nekde.cz/index.html`
+```
+curl --cert /usr/local/etc/ssl/certs/ceskadigitalniknihovna.cz.crt --key /usr/local/etc/ssl/private/ceskadigitalniknihovna.cz.key --cacert /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.crt  https://cdk-auth.domena.nekde.cz/index.html
+```
 
 **Vysledek testu:**
 
