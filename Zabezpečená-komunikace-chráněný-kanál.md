@@ -152,7 +152,7 @@ Heslo k zipu pak je možno poslat samosatně, například formou SMS pověřené
 
 
 
-        # Nastaveni pro Kramerius 5  
+        # Nastaveni pro Kramerius 7
         <LocationMatch "^/api/cdk/v7.0/forward/(.*)$">
             SSLOptions +StdEnvVars
             <RequireAll>
