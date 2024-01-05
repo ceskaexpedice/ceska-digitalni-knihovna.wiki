@@ -166,7 +166,7 @@ Heslo k zipu pak je možno poslat samosatně, například formou SMS pověřené
 
                 # Nastaveni pro K7
                 ProxyPass "http://localhost:8080/search/api/cdk/v7.0/forward/$1" retry=5
-                ProxyPassReverse "http://localhost:8080/api/cdk/v7.0/forward/$1"
+                ProxyPassReverse "http://localhost:8080/search/api/cdk/v7.0/forward/$1"
 
             </IfModule>
         </LocationMatch>
