@@ -228,3 +228,15 @@ cdk.secured.channel=true
 
 
 Restart instance Krameria a testování.
+
+**Otestovani funkcnosti:**
+`curl --cert /usr/local/etc/ssl/certs/ceskadigitalniknihovna.cz.crt --key /usr/local/etc/ssl/private/ceskadigitalniknihovna.cz.key --cacert /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.crt  https://cdk-auth.domena.nekde.cz/index.html`
+
+**Vysledek testu:**
+![image](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/assets/16591052/64d257ee-56e1-4433-9fcd-7688f5c7b7a0)
+
+**Broser by mel bez certifikatu vratit chybu:**
+![image](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/assets/16591052/87ae7b93-c776-43a0-a026-feefa94024ac)
+
+
+
