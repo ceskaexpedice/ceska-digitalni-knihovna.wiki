@@ -330,16 +330,26 @@ Zákázat komunikaci přes API `/search/api/v5.0/cdk/forward/*` ze standardního
 
 Restart instance Krameria a testování.
 
-**Otestovani funkčnosti kanálu:**
+
+### Testování funčnosti kanálu
+
+Pro otestování je možno použít příkaz curl a vygenerované certifikáty. 
+
+#### Příklad dotazu pro K5
 ```
-curl --cert /usr/local/etc/ssl/certs/ceskadigitalniknihovna.cz.crt --key /usr/local/etc/ssl/private/ceskadigitalniknihovna.cz.key --cacert /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.crt  https://cdk-auth.domena.nekde.cz/index.html
+curl --cert /usr/local/etc/ssl/certs/ceskadigitalniknihovna.cz.crt --key /usr/local/etc/ssl/private/ceskadigitalniknihovna.cz.key --cacert /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.crt  https://cdk-auth.domena.nekde.cz/search/api/v5.0/cdk/forward/user
 ```
 
-**Vysledek testu:**
+#### Příklad dotazu pro K7
+```
+curl --cert /usr/local/etc/ssl/certs/ceskadigitalniknihovna.cz.crt --key /usr/local/etc/ssl/private/ceskadigitalniknihovna.cz.key --cacert /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.crt  https://cdk-auth.domena.nekde.cz/search/api/cdk/v7.0/forward/user
+```
 
-![image](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/assets/16591052/64d257ee-56e1-4433-9fcd-7688f5c7b7a0)
+Výsledkem by měl být json objekt, reprezentující uživatele. 
+ 
 
-**Broser by mel bez certifikatu vratit chybu:**
+#### Přístup přes browser
+Jakýkoliv přístup přes browser by měl vyhodit chybu z důvodu neexistence klientského certifikátu.
 
 ![image](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/assets/16591052/87ae7b93-c776-43a0-a026-feefa94024ac)
 
