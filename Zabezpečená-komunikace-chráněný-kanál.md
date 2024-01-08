@@ -115,7 +115,9 @@ a dále použít (expirace 15 let):
 root@stroj:~# openssl x509 -req -in /usr/local/etc/ssl/certs/ceskadigitalniknihovna.cz.csr -CA /usr/local/etc/ssl/certs/kramerius-ca.crt -CAkey /usr/local/etc/ssl/private/kramerius-ca.key -CAcreateserial -out /usr/local/etc/ssl/certs/ceskadigitalniknihovna.cz.crt -days 5475 -sha256 -extfile /usr/local/etc/ssl/ceskadigitalniknihovna.cz.ext
 ```
 
-5. Privátní klíč a certifikát klienta, vytvořené v bodu 4, předat bezpečným způsobem správci ČDK (kontakty podchycené v příslušné smlouvě).
+### Předání certifikátů a klíčů pověřené osobě
+
+Privátní klíč a certifikát klienta, vytvořené v předchozím bodu předat bezpečným způsobem správci ČDK (kontakty podchycené v příslušné smlouvě).
 
 Certifikáty je možno poslat ve formátu zašifrovaného zipu s následující strukturou: 
 
