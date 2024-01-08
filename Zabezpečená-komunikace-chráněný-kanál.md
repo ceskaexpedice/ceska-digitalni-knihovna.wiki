@@ -299,11 +299,17 @@ Fragmenty konfigurace pro Apache webserver (u proxy modulu případně upravit �
 </IfModule>
 ```
 
-7. Upravit konfiguraci jádra Krameria -> povolit autorizační endpoint jádra
+### Konfigurační změny na straně jádra
+
+#### Společné pro K5 i K7
+Povolit autorizační endpoint jádra
  * V adresáři ~/.kramerius4/configuration.properties povolit konfigurační proměnnou:
 ```
 cdk.secured.channel=true
 ```  
+
+#### Dodatečná editace web.xml u K5
+
  * U instance K5 je ještě navíc nutno odkomentovat v konfiguračním souboru web.xml:
 
 `kramerius@stroj:~$ vim $CATALINA_BASE/webapps/search/WEB-INF/web.xml`
@@ -311,15 +317,20 @@ cdk.secured.channel=true
 ![web xml-00](https://user-images.githubusercontent.com/8750622/223075879-57888136-4e8e-45b3-9c10-883e7125015e.png)
 
 
-8. Zákázat komunikaci přes API `/search/api/v5.0/cdk/forward/*` ze standardního prostředí. Konfigurace pro server Apache může být konfigurace následující:
+### Zakázání proxy pro standardní API
 
-   -  K5  - `ProxyPass /search/api/v5.0/cdk/forward/* !`
-   - K7  - `ProxyPass /search/api/cdk/v7.0/forward/* !`
+Zákázat komunikaci přes API `/search/api/v5.0/cdk/forward/*` ze standardního prostředí. Konfigurace pro server Apache může být konfigurace následující:
+
+#### Pro K5
+`ProxyPass /search/api/v5.0/cdk/forward/* !`
+
+#### Pro K7
+`ProxyPass /search/api/cdk/v7.0/forward/* !`
 
 
 Restart instance Krameria a testování.
 
-**Otestovani funkcnosti:**
+**Otestovani funkčnosti kanálu:**
 ```
 curl --cert /usr/local/etc/ssl/certs/ceskadigitalniknihovna.cz.crt --key /usr/local/etc/ssl/private/ceskadigitalniknihovna.cz.key --cacert /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.crt  https://cdk-auth.domena.nekde.cz/index.html
 ```
