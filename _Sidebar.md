@@ -11,7 +11,5 @@
       - [Konfigurace serveru Apache](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/Zabezpe%C4%8Den%C3%A1-komunikace-chr%C3%A1n%C4%9Bn%C3%BD-kan%C3%A1l#konfigurace-serveru-apache)
          - [Pro verzi K5](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/Zabezpe%C4%8Den%C3%A1-komunikace-chr%C3%A1n%C4%9Bn%C3%BD-kan%C3%A1l#kramerius-5)
          - [Pro verzi K7](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/Zabezpe%C4%8Den%C3%A1-komunikace-chr%C3%A1n%C4%9Bn%C3%BD-kan%C3%A1l#kramerius-7)
-
-
     - [Řízení přístupu v samotných instancích](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/%C5%98izen%C3%AD-p%C5%99%C3%ADstupu-pro-instance-K5-a-K7)
 
