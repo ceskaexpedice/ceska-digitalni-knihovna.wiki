@@ -38,7 +38,7 @@ datum expirace nastavit dlouhé (zde 20 let - 7300 dní):
 root@stroj:~# openssl req -x509 -new -nodes -key /usr/local/etc/ssl/private/kramerius-ca.key -sha256 -days 7300 -out /usr/local/etc/ssl/certs/kramerius-ca.crt
 ```
 
-**3. Vytvoření certifikátu pro endpoint na straně lokální instance Krameria která bude zapojena do ČDK:**
+**3. Vytvoření certifikátu pro endpoint na straně lokální instance Krameria, která bude zapojena do ČDK:**
 ```
 root@stroj:~# openssl genrsa -out /usr/local/etc/ssl/private/cdk-auth.domena.nekde.cz.key 2048
 
@@ -63,6 +63,8 @@ a dále použít (expirace 15 let):
 ```
 root@stroj:~# openssl x509 -req -in /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.csr -CA /usr/local/etc/ssl/certs/kramerius-ca.crt -CAkey /usr/local/etc/ssl/private/kramerius-ca.key -CAcreateserial -out /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.crt -days 5475 -sha256 -extfile /usr/local/etc/ssl/cdk-auth.domena.nekde.cz.ext
 ```
+
+
 
 **4. Vytvoření certifikátu pro ČDK harvester (bez passphrase):**
 ```
