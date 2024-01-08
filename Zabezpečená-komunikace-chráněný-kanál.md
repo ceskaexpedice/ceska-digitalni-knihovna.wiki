@@ -4,7 +4,7 @@ Poskytování chráněného obsahu mezi ČDK a jednotlivými instancemi krameria
  
 Poznámka: doménu `domena.nekde.cz` nahradit doménou, pod kterou běží/poběží instance Krameria s příslušným endpointem.
 
-
+### Vytvoření certifikátů
 
 1. Vytvoření adresářové struktury:
 ```
