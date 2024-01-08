@@ -128,9 +128,9 @@ Heslo k zipu pak je možno poslat samosatně, například formou SMS pověřené
 
 ### Konfigurace serveru apache
 
-#### Kramerius 5 
-Fragment konfigurace pro Apache webserver (u proxy modulu případně upravit číslo portu na kterém na backendu poslouchá Tomcat s jádrem Krameria - zde 8080, případně i IP adresu):
+Fragmenty konfigurace pro Apache webserver (u proxy modulu případně upravit číslo portu na kterém na backendu poslouchá Tomcat s jádrem Krameria - zde 8080, případně i IP adresu)
 
+#### Kramerius 5 
 
  ```
 <IfModule mod_ssl.c>
