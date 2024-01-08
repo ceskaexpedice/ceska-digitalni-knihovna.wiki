@@ -44,6 +44,18 @@ root@stroj:~# openssl genrsa -out /usr/local/etc/ssl/private/cdk-auth.domena.nek
 
 root@stroj:~# openssl req -new -key /usr/local/etc/ssl/private/cdk-auth.domena.nekde.cz.key -out /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.csr -addext "subjectAltName = DNS:cdk-auth.domena.nekde.cz"
 ```
+Při vytváření certifkátu je třeba vyplnit všechny atributy certifikátu: 
+
+```
+Country Name (2 letter code) [AU]: ...
+State or Province Name (full name) [Some-State]: ...
+Locality Name (eg, city) []: ...
+```
+Je možno rovněž zadat heslo ke klíči. Doporučujeme nechat prázdné: 
+```
+A challenge password []:
+```
+
 do konfiguračního souboru:
 
 `root@stroj~:# vim /usr/local/etc/ssl/cdk-auth.domena.nekde.cz.ext`
@@ -59,7 +71,7 @@ subjectAltName = @alt_names
 DNS.1 = cdk-auth.domena.nekde.cz
 
 ```
-a dále použít (expirace 15 let):
+a dále vytvořit samotný certifikát. Dopručená expirace certifkátu je 15 let:
 ```
 root@stroj:~# openssl x509 -req -in /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.csr -CA /usr/local/etc/ssl/certs/kramerius-ca.crt -CAkey /usr/local/etc/ssl/private/kramerius-ca.key -CAcreateserial -out /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.crt -days 5475 -sha256 -extfile /usr/local/etc/ssl/cdk-auth.domena.nekde.cz.ext
 ```
