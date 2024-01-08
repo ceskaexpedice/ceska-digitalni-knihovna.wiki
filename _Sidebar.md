@@ -7,6 +7,6 @@
       - [Sklízení dat](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/%C4%8CDK-RightLib#skl%C3%ADzen%C3%AD-dat)
     - [Nastaveni chraneneho kanalu](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/Zabezpečená-komunikace-chráněný-kanál)
       - [Vytvoření certifikátů](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/Zabezpe%C4%8Den%C3%A1-komunikace-chr%C3%A1n%C4%9Bn%C3%BD-kan%C3%A1l#vytvo%C5%99en%C3%AD-certifik%C3%A1t%C5%AF)
-      - [Předání certifkátů](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/Zabezpe%C4%8Den%C3%A1-komunikace-chr%C3%A1n%C4%9Bn%C3%BD-kan%C3%A1l#vytvo%C5%99en%C3%AD-certifik%C3%A1t%C5%AF)
+      - [Předání certifkátů](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/Zabezpe%C4%8Den%C3%A1-komunikace-chr%C3%A1n%C4%9Bn%C3%BD-kan%C3%A1l#p%C5%99ed%C3%A1n%C3%AD-certifik%C3%A1t%C5%AF-a-kl%C3%AD%C4%8D%C5%AF-pov%C4%9B%C5%99en%C3%A9-osob%C4%9B)
     - [Řízení přístupu v samotných instancích](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/%C5%98izen%C3%AD-p%C5%99%C3%ADstupu-pro-instance-K5-a-K7)
 
