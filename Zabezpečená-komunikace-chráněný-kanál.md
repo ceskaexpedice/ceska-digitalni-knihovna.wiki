@@ -126,8 +126,97 @@ Certifikáty je možno poslat ve formátu zašifrovaného zipu s následující 
  
 Heslo k zipu pak je možno poslat samosatně, například formou SMS pověřené osobě. 
 
+### Konfigurace serveru apache
 
-6. Fragment konfigurace pro Apache webserver (u proxy modulu případně upravit číslo portu na kterém na backendu poslouchá Tomcat s jádrem Krameria - zde 8080, případně i IP adresu):
+#### Kramerius 5 
+Fragment konfigurace pro Apache webserver (u proxy modulu případně upravit číslo portu na kterém na backendu poslouchá Tomcat s jádrem Krameria - zde 8080, případně i IP adresu):
+
+
+ ```
+<IfModule mod_ssl.c>
+
+    <VirtualHost *:443>
+
+        ServerAdmin webmaster@domena.nekde.cz
+        ServerName cdk-auth.domena.nekde.cz
+
+        HostnameLookups On
+        ServerSignature Off
+
+        SSLEngine On
+        SSLUseStapling Off
+        SSLVerifyClient require
+        SSLVerifyDepth 10
+
+        SSLCertificateFile /usr/local/etc/ssl/certs/cdk-auth.domena.nekde.cz.crt
+        SSLCertificateKeyFile /usr/local/etc/ssl/private/cdk-auth.domena.nekde.cz.key
+        SSLCACertificateFile /usr/local/etc/ssl/certs/kramerius-ca.crt
+
+        DocumentRoot "/var/www/cdk-auth.domena.nekde.cz"
+
+        <Directory "/var/www/cdk-auth.domena.nekde.cz/">
+            Options -Indexes +FollowSymLinks +MultiViews
+            SSLOptions +StdEnvVars
+            AllowOverride None
+            <RequireAll>
+                <RequireAny>
+                    Require expr %{SSL_CLIENT_S_DN_CN} == "ceskadigitalniknihovna.cz"
+                    Require expr %{SSL_CLIENT_S_DN_CN} == "czechdigitallibrary.cz"
+                </RequireAny>
+            </RequireAll>
+        </Directory>
+
+        ErrorLog ${APACHE_LOG_DIR}/cdk-auth.domena.nekde.cz-error.log
+
+        # Possible values include: debug, info, notice, warn, error, crit,
+        # alert, emerg.
+        LogLevel warn
+
+        CustomLog ${APACHE_LOG_DIR}/cdk-auth.domena.nekde.cz-access.log combined
+
+        # pro debug ucely logovat obsah autorizacniho tokenu z CDK
+        LogFormat "%h -> %t -> \"Status: %>s\" -> \"CDK_TOKEN_PARAMETERS: %{CDK_TOKEN_PARAMETERS}i\"" cdk-auth-audit
+
+        CustomLog ${APACHE_LOG_DIR}/cdk-auth.domena.nekde.cz-audit.log cdk-auth-audit
+
+        <IfModule mod_proxy.c>
+            ProxyIOBufferSize 65536
+        </IfModule>
+
+        <LocationMatch "^/search/api/v5.0/cdk/forward/(.*)$">
+            SSLOptions +StdEnvVars
+            <RequireAll>
+                <RequireAny>
+                    Require expr %{SSL_CLIENT_S_DN_CN} == "ceskadigitalniknihovna.cz"
+                    Require expr %{SSL_CLIENT_S_DN_CN} == "czechdigitallibrary.cz"
+                </RequireAny>
+            </RequireAll>
+            <IfModule mod_proxy_http.c>
+                ProxyPreserveHost On
+
+                # Nastaveni pro K5
+
+                ProxyPass "http://localhost:8080/search/api/v5.0/cdk/forward/$1" retry=5
+                ProxyPassReverse "http://localhost:8080/search/api/v5.0/cdk/forward/$1"
+
+            </IfModule>
+        </LocationMatch>
+
+        <IfModule mod_rewrite.c>
+            RewriteEngine On
+            RewriteRule "^/search/api/v5.0/cdk/forward$" "https://%{HTTP_HOST}/search/api/v5.0/cdk/forward/" [R=301,L]
+        </IfModule>
+
+    </VirtualHost>
+
+</IfModule>
+```
+
+
+#### Kramerius 7
+
+
+Fragment konfigurace pro Apache webserver (u proxy modulu případně upravit číslo portu na kterém na backendu poslouchá Tomcat s jádrem Krameria - zde 8080, případně i IP adresu):
  ```
 <IfModule mod_ssl.c>
 
