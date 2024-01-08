@@ -78,12 +78,25 @@ root@stroj:~# openssl x509 -req -in /usr/local/etc/ssl/certs/cdk-auth.domena.nek
 
 
 
-**4. Vytvoření certifikátu pro ČDK harvester (bez passphrase):**
+**4. Vytvoření certifikátu pro ČDK harvester:**
 ```
 root@stroj:~# openssl genrsa -out /usr/local/etc/ssl/private/ceskadigitalniknihovna.cz.key 2048
 
 root@stroj:~# openssl req -new -sha256 -key /usr/local/etc/ssl/private/ceskadigitalniknihovna.cz.key -out /usr/local/etc/ssl/certs/ceskadigitalniknihovna.cz.csr -addext "subjectAltName = DNS:czechdigitallibrary.cz"
 ```
+
+Opět je třeba vyplnit atributy certifkátu (Country Name, Locality Name, Organization Unit, atd..), doporučujeme zde minimálně vyplnit vlastnost 
+common name následovně: 
+
+```
+Common Name (e.g. server FQDN or YOUR name) []:ceskadigitalniknihovna.cz
+```
+
+Opět možno rovněž zadat heslo ke klíči. Doporučujeme nechat prázdné: 
+```
+A challenge password []:
+```
+
 do konfiguračního souboru:
 
 `root@stroj:~# vim /usr/local/etc/ssl/ceskadigitalniknihovna.cz.ext`
