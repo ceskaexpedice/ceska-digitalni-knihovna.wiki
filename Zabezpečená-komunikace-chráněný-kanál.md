@@ -214,9 +214,6 @@ Fragmenty konfigurace pro Apache webserver (u proxy modulu případně upravit �
 
 
 #### Kramerius 7
-
-
-Fragment konfigurace pro Apache webserver (u proxy modulu případně upravit číslo portu na kterém na backendu poslouchá Tomcat s jádrem Krameria - zde 8080, případně i IP adresu):
  ```
 <IfModule mod_ssl.c>
 
@@ -289,31 +286,6 @@ Fragment konfigurace pro Apache webserver (u proxy modulu případně upravit č
             </IfModule>
         </LocationMatch>
 
-        # Nastaveni pro Kramerius 5  
-        <LocationMatch "^/search/api/v5.0/cdk/forward/(.*)$">
-            SSLOptions +StdEnvVars
-            <RequireAll>
-                <RequireAny>
-                    Require expr %{SSL_CLIENT_S_DN_CN} == "ceskadigitalniknihovna.cz"
-                    Require expr %{SSL_CLIENT_S_DN_CN} == "czechdigitallibrary.cz"
-                </RequireAny>
-            </RequireAll>
-            <IfModule mod_proxy_http.c>
-                ProxyPreserveHost On
-
-                # Nastaveni pro K5
-
-                ProxyPass "http://localhost:8080/search/api/v5.0/cdk/forward/$1" retry=5
-                ProxyPassReverse "http://localhost:8080/search/api/v5.0/cdk/forward/$1"
-
-            </IfModule>
-        </LocationMatch>
-
-        # Pro K5 
-        <IfModule mod_rewrite.c>
-            RewriteEngine On
-            RewriteRule "^/search/api/v5.0/cdk/forward$" "https://%{HTTP_HOST}/search/api/v5.0/cdk/forward/" [R=301,L]
-        </IfModule>
 
         # Pro K7  
         <IfModule mod_rewrite.c>
