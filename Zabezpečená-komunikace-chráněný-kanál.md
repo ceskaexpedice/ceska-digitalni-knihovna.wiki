@@ -117,7 +117,7 @@ root@stroj:~# openssl x509 -req -in /usr/local/etc/ssl/certs/ceskadigitalnikniho
 
 ### Předání certifikátů a klíčů pověřené osobě
 
-Privátní klíč a certifikát klienta, vytvořené v předchozím bodu předat bezpečným způsobem správci ČDK (kontakty podchycené v příslušné smlouvě).
+Privátní klíč a certifikát klienta, vytvořené v předchozím bodu předat bezpečným způsobem správci ČDK (kontakty podchycené v příslušné smlouvě). Spolu s tím předejte i adresu, na které byl chráněný kanál zřízen.
 
 Certifikáty je možno poslat ve formátu zašifrovaného zipu s následující strukturou: 
 
