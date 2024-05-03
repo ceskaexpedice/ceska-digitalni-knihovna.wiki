@@ -279,9 +279,9 @@ Fragmenty konfigurace pro Apache webserver (u proxy modulu případně upravit �
             <IfModule mod_proxy_http.c>
                 ProxyPreserveHost On
 
-                # Nastaveni pro K7
-                ProxyPass "http://localhost:8080/search/api/cdk/v7.0/forward/$1" retry=5
-                ProxyPassReverse "http://localhost:8080/search/api/cdk/v7.0/forward/$1"
+                # Nastaveni pro K7 - port api krameria se muze lisit podle dane instalace
+                ProxyPass "http://127.0.0.1:8088/search/api/cdk/v7.0/forward/$1" retry=5
+                ProxyPassReverse "http://127.0.0.1:8088/search/api/cdk/v7.0/forward/$1"
 
             </IfModule>
         </LocationMatch>
@@ -298,7 +298,7 @@ Fragmenty konfigurace pro Apache webserver (u proxy modulu případně upravit �
            <IfModule mod_proxy_http.c>
                ProxyPreserveHost On
 
-               # Nastaveni pro K7
+               # Nastaveni pro K7 - port api krameria se muze lisit podle dane instalace
                ProxyPass "http://127.0.0.1:8088/search/api/client/v7.0/$1" retry=5
                ProxyPassReverse "http://127.0.0.1:8088/search/api/client/v7.0/$1"
 
