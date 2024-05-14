@@ -373,9 +373,3 @@ Jakýkoliv přístup přes browser by měl vyhodit chybu z důvodu neexistence k
 ![image](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/assets/16591052/87ae7b93-c776-43a0-a026-feefa94024ac)
 
 
-#### Docker compose
-
-Pro zprovoznění stačí nastavit nastavit systémovou proměnnou CDK_HOSTNAME, vytvořit prázdné adresáře a vytvářené konfigurace a certifikáty a spustit. Bližší popis je vidět [zde](https://github.com/ceskaexpedice/kramerius-docker-compose/blob/main/README.md#spu%C5%A1t%C4%9Bn%C3%AD-image-pro-chr%C3%A1n%C4%9Bn%C3%BD-kan%C3%A1l)
- 
-
-
