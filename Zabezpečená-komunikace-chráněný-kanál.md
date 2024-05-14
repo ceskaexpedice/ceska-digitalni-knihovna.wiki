@@ -1,6 +1,13 @@
 ## Zabezpečená komunikace/chráněný kanál
 
-Poskytování chráněného obsahu mezi ČDK a jednotlivými instancemi krameria je zabezpečeno tzv. chráněným kanálem. Jedná se endpoint povolený na straně zdrojové instance, který je dostupný pouze pomocí klientského certifikátu.  Vytvoření chráněného kanálu je pro K5 i K7 stejné. Pro K5 je vyžadována verze **`5.8.3`** a vyšší.  Zde je stručný popis vytvoření (návod platí pro distribuci `Debian GNU/Linux`): 
+Poskytování chráněného obsahu mezi ČDK a jednotlivými instancemi krameria je zabezpečeno tzv. chráněným kanálem. Jedná se endpoint povolený na straně zdrojové instance, který je dostupný pouze pomocí klientského certifikátu.  Vytvoření chráněného kanálu je pro K5 i K7 stejné. Pro K5 je vyžadována verze **`5.8.3`** a vyšší.  
+
+### Nově je pro vytvoření chráněného kanálu vytvořen docker image, jeho nasazení je popsáno zde: https://github.com/ceskaexpedice/kramerius-docker-compose/blob/main/README.md#chr%C3%A1n%C4%9Bn%C3%BD-kan%C3%A1l
+
+***
+
+
+Zde je stručný popis vytvoření (návod platí pro distribuci `Debian GNU/Linux`): 
  
 Poznámka: doménu `domena.nekde.cz` nahradit doménou, pod kterou běží/poběží instance Krameria s příslušným endpointem.
 
