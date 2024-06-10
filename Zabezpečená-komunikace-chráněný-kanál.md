@@ -348,10 +348,10 @@ cdk.secured.channel=true
 Zákázat komunikaci přes API `/search/api/v5.0/cdk/forward/*` ze standardního prostředí. Konfigurace pro server Apache může být konfigurace následující:
 
 #### Pro K5
-`ProxyPass /search/api/v5.0/cdk/forward/* !`
+`ProxyPass /search/api/v5.0/cdk/forward/ !`
 
 #### Pro K7
-`ProxyPass /search/api/cdk/v7.0/forward/* !`
+`ProxyPass /search/api/cdk/v7.0/forward/ !`
 
 
 Restart instance Krameria a testování.
