@@ -128,7 +128,7 @@ Privátní klíč a certifikát klienta, vytvořené v předchozím bodu předat
 
 Certifikáty je možno poslat ve formátu zašifrovaného zipu s následující strukturou: 
 
-![image](https://user-images.githubusercontent.com/675753/233322210-c5b380db-d6dd-4cd0-ae83-3023b1dd305a.png)
+![package](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/assets/675753/326ede07-c85c-4de8-9c3f-72b7835a26f8)
 
  
 Heslo k zipu pak je možno poslat samosatně, například formou SMS pověřené osobě. 
