@@ -1,0 +1,1 @@
+Technicky popis
