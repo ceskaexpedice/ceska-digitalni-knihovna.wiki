@@ -13,9 +13,9 @@
       - [Konfigurační změny na straně jádra](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/Zabezpe%C4%8Den%C3%A1-komunikace-chr%C3%A1n%C4%9Bn%C3%BD-kan%C3%A1l#konfigura%C4%8Dn%C3%AD-zm%C4%9Bny-na-stran%C4%9B-j%C3%A1dra)
       - [Testování kanálu](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/Zabezpe%C4%8Den%C3%A1-komunikace-chr%C3%A1n%C4%9Bn%C3%BD-kan%C3%A1l#testov%C3%A1n%C3%AD-fun%C4%8Dnosti-kan%C3%A1lu)
     - [Řízení přístupu v samotných instancích](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/wiki/%C5%98izen%C3%AD-p%C5%99%C3%ADstupu-pro-instance-K5-a-K7)
--
-- [Miroring a load balancing ČDK ] (mlbK7)
--
+
+- [Miroring a load balancing ČDK](mlbK7)
+
 - [ČDK postavená na verzi K5](cdkv5) 
     - [API K5](API-pro-zíkávání-dat)
 
